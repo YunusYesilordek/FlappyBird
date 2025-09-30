@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\Flappy Bird\obj\Debug\net9.0-windows\FlappyBirdGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Flappy Bird\obj\Debug\net9.0-windows\FlappyBirdGame.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Flappy Bird\obj\Debug\net9.0-windows\FlappyBirdGame.AssemblyInfo.cs
+C:\Users\HP\Desktop\Flappy Bird\obj\Debug\net9.0-windows\FlappyBirdGame.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Flappy Bird\bin\Debug\net9.0-windows\FlappyBirdGame.exe
+C:\Users\HP\Desktop\Flappy Bird\bin\Debug\net9.0-windows\FlappyBirdGame.deps.json
+C:\Users\HP\Desktop\Flappy Bird\bin\Debug\net9.0-windows\FlappyBirdGame.runtimeconfig.json
+C:\Users\HP\Desktop\Flappy Bird\bin\Debug\net9.0-windows\FlappyBirdGame.dll
+C:\Users\HP\Desktop\Flappy Bird\bin\Debug\net9.0-windows\FlappyBirdGame.pdb
+C:\Users\HP\Desktop\Flappy Bird\obj\Debug\net9.0-windows\FlappyBirdGame.dll
+C:\Users\HP\Desktop\Flappy Bird\obj\Debug\net9.0-windows\refint\FlappyBirdGame.dll
+C:\Users\HP\Desktop\Flappy Bird\obj\Debug\net9.0-windows\FlappyBirdGame.pdb
+C:\Users\HP\Desktop\Flappy Bird\obj\Debug\net9.0-windows\FlappyBirdGame.genruntimeconfig.cache
+C:\Users\HP\Desktop\Flappy Bird\obj\Debug\net9.0-windows\ref\FlappyBirdGame.dll
